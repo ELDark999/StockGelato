@@ -1,0 +1,13 @@
+{
+  "name": "stockgelato",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de inventario y alertas de reposición para heladería - Proyecto Final Generación T",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
